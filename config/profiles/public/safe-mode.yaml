@@ -1,0 +1,74 @@
+# Safe Mode Configuration Profile
+# Conservative settings for production environments
+
+general:
+  min_file_size_gb: 0.5
+  max_retries: 10
+  log_retention_days: 90
+  show_progress: true
+  verbose_logging: true
+
+paths:
+  exclude_paths:
+  - \$Recycle.Bin\
+  - \System Volume Information\
+  - \Windows\CSC\
+  - \ProgramData\Microsoft\Windows\Containers\
+  - \Windows\Temp\
+  - \PerfLogs\
+  - \pagefile.sys
+  - \hiberfil.sys
+  handle_exe: ""
+  include_network: false
+  include_removable: false
+
+virtual_machine:
+  shutdown_timeout: 600
+  retry_count: 5
+  retry_delay: 10
+
+compression:
+  preferred_method: auto
+  create_backup_by_default: true
+  backup_retention_hours: 72
+  prefer_hardlinks: false
+
+performance:
+  enable_parallel: false
+  max_parallel_jobs: 1
+  io_throttle_delay: 200
+
+platform:
+  windows:
+    use_hyper_v: true
+    use_diskpart: true
+  linux:
+    use_qemu_img: true
+    use_vboxmanage: false
+
+gui:
+  window_size:
+    width: 800
+    height: 600
+  theme: default
+  auto_refresh_interval: 10
+
+web_gui:
+  host: 127.0.0.1
+  port: 8080
+  auto_open_browser: false
+  enable_cors: false
+
+logging:
+  level: DEBUG
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(funcName)s:%(lineno)d - %(message)s'
+  rotation:
+    max_bytes: 20971520
+    backup_count: 10
+  console_output: true
+
+_metadata:
+  profile_name: safe-mode
+  is_private: false
+  created_at: "2025-11-01"
+  description: "Safe mode configuration for production environments"

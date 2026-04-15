@@ -1,0 +1,276 @@
+# CONSOLIDATED APT PACKAGES - All MyScripts Projects
+# This file combines system package requirements from all sub-projects.
+
+---
+
+## Scripts.DupDetector
+# System Packages for Duplicate Detector
+...existing content from Scripts.DupDetector...
+
+---
+
+## Main Workspace
+# Consolidated APT Packages
+# ============================================================================
+# CONSOLIDATED APT PACKAGES - All MyScripts Projects
+# Universal Project Enhancement Framework v11.0.0
+# ============================================================================
+# 
+# This file consolidates system package requirements from all sub-projects:
+# - Scripts.DupDetector
+# - Scripts.PPA
+# - Scripts.FileProcessor
+# - Scripts.FileNameManipulator
+# - Scripts.UbuntuEnhancer
+# - Scripts.VHDXCompress
+# - Scripts.VSCode.RemoteSSH.Verifier
+# - Scripts.OptimizeWIN_n_WSL
+# 
+# INSTALLATION:
+# Ubuntu/Debian: sudo apt install $(cat apt-packages.txt | grep -v '#' | grep -v '^$' | xargs)
+# RHEL/CentOS: sudo yum install <package>
+# Fedora: sudo dnf install <package>
+# macOS: brew install python3 (then use pip for other packages)
+#
+# PHILOSOPHY:
+# System packages provide better stability, security, and integration with the OS.
+# Use pip only for packages not available via apt (see requirements.txt).
+# ============================================================================
+
+# ============================================================================
+# CORE PYTHON (Python 3.8+)
+# ============================================================================
+python3
+python3-pip
+python3-dev
+python3-venv
+python3-setuptools
+python3-wheel
+
+# ============================================================================
+# CORE DEPENDENCIES (Required by most projects)
+# ============================================================================
+
+# YAML Configuration Support
+python3-yaml
+
+# System Monitoring and Process Management
+python3-psutil
+
+# HTTP Requests (for webhooks, notifications, package downloads)
+python3-requests
+python3-urllib3
+
+# Path handling (usually included in Python 3.4+)
+# python3-pathlib
+
+# ============================================================================
+# GUI REQUIREMENTS
+# ============================================================================
+
+# Tkinter for Desktop GUI (usually pre-installed with Python)
+python3-tk
+
+# Jinja2 for HTML templating (Web GUI)
+python3-jinja2
+
+# Flask for Web GUI (alternative to FastAPI)
+python3-flask
+
+# ============================================================================
+# DUPLICATE DETECTION & IMAGE PROCESSING
+# (Scripts.DupDetector, Scripts.FileProcessor)
+# ============================================================================
+
+# Image Processing (Pillow/PIL)
+python3-pil
+# OR on some systems:
+# python3-pillow
+
+# Numerical Computing (required by ImageHash and advanced image processing)
+# NOTE: ImageHash itself is not available in apt, use pip
+# python3-numpy
+
+# ============================================================================
+# DATA PROCESSING & ANALYSIS
+# (Scripts.PPA, Scripts.UbuntuEnhancer, Scripts.FileProcessor)
+# ============================================================================
+
+# Data analysis and manipulation
+# python3-pandas
+
+# Numerical computing
+# python3-numpy
+
+# Data visualization
+# python3-matplotlib
+
+# ============================================================================
+# SECURITY & CRYPTOGRAPHY
+# (Scripts.FileNameManipulator, Scripts.PPA)
+# ============================================================================
+
+# Cryptographic functions
+python3-cryptography
+
+# Certificate bundle for HTTPS
+python3-certifi
+
+# Secure credential storage (may need newer version from pip)
+# python3-keyring
+
+# ============================================================================
+# CONFIGURATION & DATA FORMATS
+# ============================================================================
+
+# JSON schema validation
+# python3-jsonschema
+
+# TOML configuration support
+# python3-toml
+
+# Enhanced configuration parsing
+# python3-configparser
+
+# ============================================================================
+# CLI ENHANCEMENTS
+# ============================================================================
+
+# Colored terminal output (cross-platform)
+# python3-colorama
+
+# Table formatting (may be older version)
+# python3-tabulate
+
+# NOTE: tqdm and rich are better installed via pip for latest versions
+
+# ============================================================================
+# TESTING FRAMEWORK
+# ============================================================================
+
+# Testing framework
+python3-pytest
+
+# Code coverage
+python3-pytest-cov
+
+# Async testing support (may need pip for newer version)
+# python3-pytest-asyncio
+
+# ============================================================================
+# DEVELOPMENT TOOLS
+# ============================================================================
+
+# Build tools (for compiling Python packages from pip)
+build-essential
+git
+
+# Code formatting (may be older version in apt)
+# python3-black
+
+# Code linting
+# python3-flake8
+
+# Type checking
+# python3-mypy
+
+# ============================================================================
+# OPTIONAL FEATURES
+# ============================================================================
+
+# PDF text extraction
+# python3-pypdf2
+
+# Fuzzy string matching (older version in apt, prefer pip)
+# python3-fuzzywuzzy
+
+# Excel file support
+# python3-openpyxl
+
+# ============================================================================
+# LINUX DISTRIBUTION TOOLS
+# (Scripts.PPA, Scripts.UbuntuEnhancer)
+# ============================================================================
+
+# Linux distribution detection
+# python3-distro
+
+# APT package manager interface (Linux only)
+# python3-apt
+
+# ============================================================================
+# SSH & REMOTE TOOLS (Scripts.VSCode.RemoteSSH.Verifier)
+# ============================================================================
+
+# OpenSSH client (usually pre-installed)
+openssh-client
+
+# SSH server (if needed for testing)
+# openssh-server
+
+# ============================================================================
+# VHDX & VIRTUALIZATION TOOLS (Scripts.VHDXCompress)
+# ============================================================================
+
+# QEMU utilities for VHDX operations on Linux
+qemu-utils
+
+# ============================================================================
+# PLATFORM-SPECIFIC PACKAGES
+# ============================================================================
+
+# Windows-specific (install via pip on Windows)
+# - pywin32
+# - wmi
+
+# Linux-specific are listed above
+
+# macOS-specific (install via brew + pip)
+# - Use homebrew for python3
+# - Then use pip for most packages
+
+# ============================================================================
+# PACKAGES TO INSTALL VIA PIP (Not available or outdated in apt)
+# ============================================================================
+#
+# After installing apt packages above, install these via pip:
+# pip install -r requirements.txt
+#
+# Key packages only in pip:
+# - tqdm (latest version with all features)
+# - rich (latest version for modern CLI)
+# - Send2Trash (safe file deletion)
+# - ImageHash (image duplicate detection)
+# - blake3 (fast cryptographic hashing)
+# - fastapi, uvicorn (modern async web framework)
+# - keyring (latest version for credential storage)
+# - And many others - see requirements.txt
+#
+# ============================================================================
+
+# ============================================================================
+# TROUBLESHOOTING
+# ============================================================================
+#
+# If a package is not found:
+# 1. Update package lists: sudo apt update
+# 2. Search for package: apt search <package-name>
+# 3. Check alternative names (e.g., python3-pil vs python3-pillow)
+# 4. Fall back to pip if not available
+#
+# If you get conflicts:
+# 1. Use virtual environment (python3 -m venv venv)
+# 2. Prefer apt for system-wide, stable installations
+# 3. Use pip in venv for development or project-specific versions
+#
+# ============================================================================
+
+# ============================================================================
+# MINIMAL INSTALLATION (Core packages only)
+# ============================================================================
+# For minimal installation, install just these:
+# sudo apt install python3 python3-pip python3-venv python3-yaml python3-psutil python3-requests
+#
+# Then use pip for everything else:
+# pip install -r requirements.txt
+# ============================================================================

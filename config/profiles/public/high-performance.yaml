@@ -1,0 +1,74 @@
+# High Performance Configuration Profile
+# Optimized for systems with multiple cores and fast storage
+
+general:
+  min_file_size_gb: 1.0
+  max_retries: 3
+  log_retention_days: 7
+  show_progress: true
+  verbose_logging: false
+
+paths:
+  exclude_paths:
+  - \$Recycle.Bin\
+  - \System Volume Information\
+  - \Windows\CSC\
+  - \ProgramData\Microsoft\Windows\Containers\
+  - \Windows\Temp\
+  - \PerfLogs\
+  - \pagefile.sys
+  - \hiberfil.sys
+  handle_exe: ""
+  include_network: false
+  include_removable: false
+
+virtual_machine:
+  shutdown_timeout: 120
+  retry_count: 2
+  retry_delay: 3
+
+compression:
+  preferred_method: diskpart
+  create_backup_by_default: false
+  backup_retention_hours: 12
+  prefer_hardlinks: true
+
+performance:
+  enable_parallel: true
+  max_parallel_jobs: 4
+  io_throttle_delay: 50
+
+platform:
+  windows:
+    use_hyper_v: true
+    use_diskpart: true
+  linux:
+    use_qemu_img: true
+    use_vboxmanage: false
+
+gui:
+  window_size:
+    width: 1000
+    height: 700
+  theme: default
+  auto_refresh_interval: 2
+
+web_gui:
+  host: 127.0.0.1
+  port: 8080
+  auto_open_browser: true
+  enable_cors: false
+
+logging:
+  level: WARNING
+  format: '%(asctime)s - %(levelname)s - %(message)s'
+  rotation:
+    max_bytes: 5242880
+    backup_count: 3
+  console_output: false
+
+_metadata:
+  profile_name: high-performance
+  is_private: false
+  created_at: "2025-11-01"
+  description: "High performance configuration for powerful systems"

@@ -1,0 +1,74 @@
+# Default Configuration Profile
+# This is a sample public configuration profile
+
+general:
+  min_file_size_gb: 0.1
+  max_retries: 5
+  log_retention_days: 30
+  show_progress: true
+  verbose_logging: false
+
+paths:
+  exclude_paths:
+  - \$Recycle.Bin\
+  - \System Volume Information\
+  - \Windows\CSC\
+  - \ProgramData\Microsoft\Windows\Containers\
+  - \Windows\Temp\
+  - \PerfLogs\
+  - \pagefile.sys
+  - \hiberfil.sys
+  handle_exe: ""
+  include_network: false
+  include_removable: false
+
+virtual_machine:
+  shutdown_timeout: 300
+  retry_count: 3
+  retry_delay: 5
+
+compression:
+  preferred_method: auto
+  create_backup_by_default: false
+  backup_retention_hours: 24
+  prefer_hardlinks: true
+
+performance:
+  enable_parallel: false
+  max_parallel_jobs: 2
+  io_throttle_delay: 100
+
+platform:
+  windows:
+    use_hyper_v: true
+    use_diskpart: true
+  linux:
+    use_qemu_img: true
+    use_vboxmanage: false
+
+gui:
+  window_size:
+    width: 800
+    height: 600
+  theme: default
+  auto_refresh_interval: 5
+
+web_gui:
+  host: 127.0.0.1
+  port: 8080
+  auto_open_browser: true
+  enable_cors: false
+
+logging:
+  level: INFO
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  rotation:
+    max_bytes: 10485760
+    backup_count: 5
+  console_output: true
+
+_metadata:
+  profile_name: default
+  is_private: false
+  created_at: "2025-11-01"
+  description: "Default configuration profile for general use"

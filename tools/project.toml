@@ -1,0 +1,57 @@
+# Project Information
+name = "VHDXCompressionTool"
+version = "4.0.2"
+description = "Enterprise VHDX compression and optimization tool with WSL support"
+author = "Enhanced PowerShell VHDX Compression Tool"
+license = "MIT"
+repository = "https://github.com/company/vhdx-compression-tool"
+
+# Build Configuration
+[build]
+output_directory = "dist"
+include_docs = true
+include_tests = true
+include_templates = true
+create_package = true
+package_format = "zip"
+
+# Dependencies
+[dependencies]
+powershell_version = "5.1"
+required_modules = []
+optional_modules = ["Hyper-V", "PSScriptAnalyzer", "Pester"]
+
+# Testing Configuration
+[testing]
+test_framework = "Pester"
+test_directory = "build/tests"
+coverage_threshold = 80
+run_integration_tests = true
+
+# Deployment Configuration
+[deployment]
+default_install_path = "C:\\Program Files\\VHDXCompressionTool"
+create_scheduled_task = false
+service_account = "SYSTEM"
+configuration_profile = "Production"
+
+# Documentation
+[documentation]
+include_help = true
+generate_markdown = true
+include_examples = true
+api_documentation = false
+
+# Security
+[security]
+execution_policy = "RemoteSigned"
+enable_code_signing = false
+enable_audit_trail = true
+security_hardening = true
+
+# Performance
+[performance]
+default_max_jobs = 2
+enable_parallel_processing = true
+memory_limit_mb = 1024
+io_priority = "Normal"

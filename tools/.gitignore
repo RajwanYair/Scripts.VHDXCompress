@@ -1,0 +1,87 @@
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+temp/
+*.temp
+
+# Build artifacts
+dist/
+build/TestData/
+*.zip
+*.7z
+*.tar.gz
+
+# PowerShell specific
+*.ps1xml
+*.psc1
+*.psd1.bak
+*.psm1.bak
+
+# Configuration backups
+*.ini.bak
+*.config.bak
+config/*.bak
+
+# Test artifacts
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+# IDE and editor files
+.vscode/
+.vs/
+*.suo
+*.user
+*.sln.docstates
+.idea/
+
+# System files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Backup files
+*.vhdx.bak
+*.backup
+*_backup_*
+
+# Security sensitive files
+*.pfx
+*.p12
+secrets/
+credentials/
+
+# Package manager files
+packages/
+node_modules/
+.nuget/
+
+# Local development
+local/
+dev/
+sandbox/
+
+# Runtime files
+*.pid
+*.lock
+*.cache
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Performance and monitoring
+*.perf
+*.etl
+*.diagsession
+
+# Windows specific
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk

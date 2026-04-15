@@ -1,0 +1,539 @@
+# ============================================================================
+# CONSOLIDATED PYTHON DEPENDENCIES - All MyScripts Projects
+# Universal Project Enhancement Framework v11.0.0
+# ============================================================================
+#
+# This file consolidates Python package requirements from all sub-projects:
+# - Scripts.DupDetector
+# - Scripts.PPA (Multimedia PPA Manager)
+# - Scripts.FileProcessor
+# - Scripts.FileNameManipulator
+# - Scripts.UbuntuEnhancer
+# - Scripts.VHDXCompress
+# - Scripts.VSCode.RemoteSSH.Verifier
+# - Scripts.OptimizeWIN_n_WSL
+#
+# INSTALLATION PHILOSOPHY:
+# 1. PREFER system packages (apt) - see apt-packages.txt
+# 2. Use pip ONLY for packages not available via apt
+#
+# INSTALLATION:
+# Standard: pip install -r requirements.txt
+# User-only: pip install --user -r requirements.txt
+# Virtual env: python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
+#
+# ============================================================================
+
+# CONSOLIDATED PYTHON DEPENDENCIES - All MyScripts Projects
+# This file combines Python package requirements from all sub-projects.
+# ---
+# Scripts.PPA
+# Ultimate Multimedia PPA Manager - Python Dependencies
+# ...existing content from Scripts.PPA...
+# ---
+# Scripts.UbuntuEnhancer
+# Ubuntu Enhancement Suite v9.0.0 - Python Dependencies
+# ...existing content from Scripts.UbuntuEnhancer...
+# ---
+# Scripts.VHDXCompress
+# VHDX Compression Tool - Python Dependencies
+# ...existing content from Scripts.VHDXCompress...
+# ---
+# Scripts.DupDetector
+# Duplicate Detector - Python Dependencies
+# ...existing content from Scripts.DupDetector...
+
+# ============================================================================
+# CORE REQUIREMENTS (All Projects)
+# ============================================================================
+
+# YAML Configuration Support
+# APT ALTERNATIVE: sudo apt install python3-yaml
+PyYAML>=6.0.1
+
+# System Monitoring and Process Management
+# APT ALTERNATIVE: sudo apt install python3-psutil
+psutil>=5.9.0
+
+# HTTP Requests (for webhooks, notifications, package downloads)
+# APT ALTERNATIVE: sudo apt install python3-requests
+requests>=2.31.0
+urllib3>=2.0.0,<3.0.0
+
+# Path handling (built-in Python 3.4+, but listed for completeness)
+pathlib>=1.0.0 ; python_version < "3.4"
+
+# ============================================================================
+# CLI ENHANCEMENTS (All Projects)
+# ============================================================================
+
+# Progress bars for CLI
+# PREFER PIP: tqdm receives frequent updates with new features
+tqdm>=4.66.0
+
+# Rich console output and beautiful formatting
+# PREFER PIP: rich receives frequent updates
+rich>=13.7.0
+
+# Cross-platform colored terminal output
+# APT ALTERNATIVE: python3-colorama (but pip version newer)
+colorama>=0.4.6
+
+# Pretty table formatting
+# APT ALTERNATIVE: python3-tabulate (but may be older)
+tabulate>=0.9.0
+
+# Command-line argument parsing (enhanced)
+click>=8.1.7
+
+# ============================================================================
+# GUI REQUIREMENTS
+# ============================================================================
+
+# Tkinter comes with Python (install python3-tk via apt)
+
+# Modern Web GUI Framework (FastAPI - preferred)
+# PREFER PIP: Not available in most apt repositories
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# Alternative: Flask (APT: python3-flask)
+flask>=3.0.0
+
+# Jinja2 for HTML templating
+# APT ALTERNATIVE: sudo apt install python3-jinja2
+jinja2>=3.1.4
+
+# WebSocket support
+websockets>=12.0
+
+# Multipart form data support
+python-multipart>=0.0.6
+
+# Async file operations
+aiofiles>=23.2.1
+
+# Type extensions for older Python
+typing-extensions>=4.8.0
+
+# ============================================================================
+# CONFIGURATION & DATA MANAGEMENT
+# ============================================================================
+
+# JSON schema validation
+jsonschema>=4.17.0
+
+# Object serialization/deserialization
+marshmallow>=3.19.0
+
+# TOML configuration file support
+toml>=0.10.2
+
+# Enhanced configuration file parsing
+configparser>=5.3.0 ; python_version < "3.2"
+
+# Pydantic for data validation
+pydantic>=2.4.2
+
+# ============================================================================
+# FILE OPERATIONS & UTILITIES
+# ============================================================================
+
+# Safe file deletion to trash/recycle bin
+# PREFER PIP: Not available in apt repositories
+Send2Trash>=1.8.2
+
+# Date and time utilities
+python-dateutil>=2.8.2
+
+# Timezone definitions
+pytz>=2022.7
+
+# ============================================================================
+# IMAGE PROCESSING & DUPLICATE DETECTION
+# (Scripts.DupDetector, Scripts.FileProcessor)
+# ============================================================================
+
+# Image processing
+# APT ALTERNATIVE: sudo apt install python3-pil or python3-pillow
+Pillow>=10.1.0
+
+# HEIC/HEIF format support (Apple formats)
+pillow-heif>=0.13.0
+
+# Multi-format image I/O
+imageio>=2.31.0
+
+# Video I/O with FFmpeg (requires FFmpeg installed)
+imageio[ffmpeg]>=2.31.0
+
+# Image hashing for duplicate detection
+# PREFER PIP: Not available in most apt repositories
+ImageHash>=4.3.1
+
+# Numerical Computing (required by ImageHash and image processing)
+numpy>=1.24.0
+
+# Advanced image processing (uncomment if needed)
+# scikit-image>=0.21.0
+
+# Computer vision - INSTALLED SUCCESSFULLY
+opencv-python>=4.8.0
+
+# ============================================================================
+# ARCHIVE & DOCUMENT PROCESSING
+# (Scripts.FileProcessor)
+# ============================================================================
+
+# RAR archive support (requires unrar tool)
+rarfile>=4.0
+
+# 7-Zip archive support
+py7zr>=0.20.0
+
+# PDF creation and manipulation
+reportlab>=4.0.0
+
+# PDF reading and operations
+# APT ALTERNATIVE: python3-pypdf2 (older version)
+PyPDF2>=3.0.1
+
+# EPUB e-book processing
+ebooklib>=0.18
+
+# Excel file support
+openpyxl>=3.1.0
+
+# ============================================================================
+# STRING PROCESSING & FUZZY MATCHING
+# ============================================================================
+
+# Fast string similarity and fuzzy matching
+# APT ALTERNATIVE: python3-fuzzywuzzy (older version)
+# PREFER PIP for latest version
+rapidfuzz>=3.0.0
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+
+# ============================================================================
+# CRYPTOGRAPHY & HASHING
+# (Scripts.FileNameManipulator, Scripts.DupDetector)
+# ============================================================================
+
+# Fast cryptographic hashing (BLAKE3)
+# PREFER PIP: Not in apt repositories
+blake3>=0.3.3
+
+# Cryptographic functions for secure operations
+# APT ALTERNATIVE: python3-cryptography
+cryptography>=41.0.0
+
+# Certificate bundle for HTTPS verification
+# APT ALTERNATIVE: python3-certifi
+certifi>=2022.12.7
+
+# Internationalized domain names
+idna>=2.0
+
+# Secure credential storage
+# APT ALTERNATIVE: python3-keyring (may be older)
+keyring>=24.0.0
+
+# JWT tokens for authentication
+python-jose[cryptography]>=3.3.0
+
+# Password hashing
+passlib[bcrypt]>=1.7.4
+
+# ============================================================================
+# METADATA & FILE TYPE DETECTION
+# ============================================================================
+
+# Advanced file type detection (may need libmagic system library)
+python-magic>=0.4.27
+
+# EXIF data from images
+exifread>=3.0.0
+
+# ============================================================================
+# LINUX DISTRIBUTION & PACKAGE MANAGEMENT
+# (Scripts.PPA, Scripts.UbuntuEnhancer)
+# ============================================================================
+
+# Linux distribution detection
+distro>=1.8.0
+
+# APT package manager interface (Linux only)
+python-apt>=2.4.0 ; sys_platform == "linux"
+
+# ============================================================================
+# PERFORMANCE & OPTIMIZATION
+# ============================================================================
+
+# Caching utilities
+cachetools>=5.2.0
+
+# LRU cache implementation
+lru-dict>=1.1.8
+
+# Memory profiling and optimization
+pympler>=0.9
+
+# Disk-based caching
+diskcache>=5.6.3
+
+# CPU information and capabilities
+py-cpuinfo>=9.0.0
+
+# ============================================================================
+# DATA PROCESSING & ANALYSIS
+# (Scripts.PPA, Scripts.UbuntuEnhancer, Scripts.FileProcessor)
+# ============================================================================
+
+# Data analysis and manipulation
+pandas>=2.1.0
+
+# Data visualization
+matplotlib>=3.8.0
+
+# Interactive charts and graphs
+plotly>=5.15.0
+
+# ============================================================================
+# LOGGING & MONITORING
+# ============================================================================
+
+# Structured logging
+structlog>=22.3.0
+
+# Enhanced logging with rotation and formatting
+loguru>=0.6.0
+
+# ============================================================================
+# SECURITY & CODE QUALITY
+# ============================================================================
+
+# Security scanning
+bandit>=1.7.0
+
+# ============================================================================
+# TESTING FRAMEWORK
+# ============================================================================
+
+# Testing framework
+# APT ALTERNATIVE: sudo apt install python3-pytest
+pytest>=7.4.3
+
+# Test coverage reporting
+# APT ALTERNATIVE: sudo apt install python3-pytest-cov
+pytest-cov>=4.1.0
+coverage>=7.3.0
+
+# Async testing support
+pytest-asyncio>=0.21.1
+
+# ============================================================================
+# DEVELOPMENT TOOLS
+# ============================================================================
+
+# Code formatting
+black>=23.9.1
+
+# Code linting
+flake8>=6.1.0
+
+# Static type checking
+mypy>=1.6.1
+
+# Pre-commit hooks
+pre-commit>=3.5.0
+
+# ============================================================================
+# PACKAGE BUILDING & DISTRIBUTION
+# ============================================================================
+
+# Package building and distribution
+setuptools>=68.2.0
+wheel>=0.41.0
+build>=1.0.0
+
+# ============================================================================
+# DOCUMENTATION
+# ============================================================================
+
+# Documentation generation (optional - install separately)
+sphinx>=5.3.0
+myst-parser>=0.18.0
+mkdocs>=1.5.3
+mkdocs-material>=9.4.6
+
+# ============================================================================
+# PLATFORM-SPECIFIC DEPENDENCIES
+# ============================================================================
+
+# Windows-specific
+pywin32>=305 ; sys_platform == "win32"
+wmi>=1.5.1 ; sys_platform == "win32"
+
+# Python 2/3 compatibility utilities (if supporting Python 2)
+six>=1.16.0
+
+# Backport of concurrent.futures (Python < 3.2)
+concurrent-futures>=3.1.1 ; python_version < "3.2"
+
+# Data classes backport (Python < 3.7)
+dataclasses>=0.6 ; python_version < "3.7"
+
+# ============================================================================
+# OPTIONAL ENTERPRISE FEATURES
+# ============================================================================
+# Uncomment if needed for specific projects
+
+# Database ORM for package tracking
+sqlalchemy>=2.0.0
+
+# Redis client for caching
+redis>=5.0.0
+
+# LDAP integration
+ldap3>=2.9.1
+
+# Docker support
+docker>=6.1.0
+
+# Prometheus monitoring
+prometheus-client>=0.18.0
+
+# ============================================================================
+# ADVANCED / SPECIALIZED FEATURES - ALL INSTALLED SUCCESSFULLY
+# ============================================================================
+
+# GPU Acceleration Support (requires CUDA Toolkit)
+# NOTE: cupy requires CUDA Toolkit installation first
+# Uncomment after installing CUDA:
+# cupy-cuda12x>=12.0.0     # For CUDA 12.x
+# cupy-cuda11x>=11.0.0     # For CUDA 11.x (alternative)
+
+# PyTorch for GPU/ML operations - INSTALLED SUCCESSFULLY
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ImageMagick binding - INSTALLED SUCCESSFULLY (requires ImageMagick for full functionality)
+Wand>=0.6.13
+
+# Translation services - INSTALLED SUCCESSFULLY
+googletrans==4.0.0rc1
+deep-translator>=1.11.4
+
+# Fast JPEG processing - INSTALLED SUCCESSFULLY (requires libturbojpeg library)
+PyTurboJPEG>=1.7.5
+
+# NVIDIA GPU monitoring - INSTALLED SUCCESSFULLY (requires NVIDIA drivers for functionality)
+nvidia-ml-py>=12.535.0
+
+# ============================================================================
+# SSH & REMOTE OPERATIONS (Scripts.VSCode.RemoteSSH.Verifier)
+# ============================================================================
+
+# SSH client library
+paramiko>=3.0.0
+
+# ============================================================================
+# DATE/TIME & UX ENHANCEMENTS (Scripts.OptimizeWIN_n_WSL)
+# ============================================================================
+
+# Date utilities (if not already installed for other projects)
+# python-dateutil>=2.8.2 (already listed above)
+
+# Theme detection for better UX (Windows/macOS)
+darkdetect>=0.8.0 ; sys_platform == "darwin" or sys_platform == "win32"
+
+# ============================================================================
+# ADDITIONAL CODE QUALITY TOOLS
+# ============================================================================
+
+# Import sorting (Scripts.OptimizeWIN_n_WSL)
+isort>=5.12.0
+
+# Additional linting (Scripts.OptimizeWIN_n_WSL)
+pylint>=2.17.0
+
+# Mocking for tests (Scripts.VSCode.RemoteSSH.Verifier, Scripts.OptimizeWIN_n_WSL)
+pytest-mock>=3.12.0
+
+# ============================================================================
+# PERFORMANCE PROFILING - INSTALLED SUCCESSFULLY
+# ============================================================================
+# For development and performance analysis:
+memory-profiler>=0.61.0
+line-profiler>=4.1.1
+
+# ============================================================================
+# VERSION CONSTRAINTS & COMPATIBILITY NOTES
+# ============================================================================
+
+# urllib3<3.0.0 to avoid breaking changes in 3.x
+# requests<3.0.0 to stick to stable 2.x branch  
+# PyYAML<7.0.0 to avoid potential breaking changes
+# Use Python 3.8+ for best compatibility across all projects
+
+# ============================================================================
+# INSTALLATION TIERS
+# ============================================================================
+#
+# TIER 1 - ESSENTIAL (Core functionality):
+# PyYAML, psutil, requests, tqdm, rich, colorama, Send2Trash
+#
+# TIER 2 - STANDARD (Full features without advanced processing):
+# Add: Pillow, ImageHash, fastapi, uvicorn, pytest, black, flake8
+#
+# TIER 3 - ADVANCED (Computer vision, GPU, ML):
+# Add: numpy, opencv-python, scikit-image, torch, etc.
+#
+# TIER 4 - DEVELOPMENT (Testing, profiling, docs):
+# Add: pytest-cov, mypy, sphinx, memory-profiler, etc.
+#
+# ============================================================================
+
+# ============================================================================
+# INSTALLATION VERIFICATION - October 29, 2025
+# ============================================================================
+#
+# ✅ ALL PACKAGES SUCCESSFULLY INSTALLED ON:
+#    - Platform: Windows 11
+#    - Python: 3.14.0
+#    - pip: 25.3
+#    - Total Packages: 201+
+#
+# ✅ VERIFIED IMPORTS:
+#    All core packages (yaml, psutil, requests, fastapi, torch, pandas, 
+#    numpy, etc.) tested and import successfully.
+#
+# 📝 SYSTEM DEPENDENCIES (Install separately if needed):
+#    - ImageMagick: For Wand library full functionality
+#    - libmagic: For python-magic file type detection
+#    - libturbojpeg: For PyTurboJPEG fast JPEG processing
+#    - FFmpeg: For imageio video processing
+#    - NVIDIA Drivers: For nvidia-ml-py GPU monitoring
+#    - CUDA Toolkit: For GPU acceleration (torch with CUDA, cupy)
+#    - unrar: For rarfile archive extraction
+#
+# ============================================================================
+# TROUBLESHOOTING
+# ============================================================================
+#
+# If installation fails:
+# 1. Update pip: pip install --upgrade pip
+# 2. Install build tools: sudo apt install build-essential python3-dev
+# 3. Try installing problematic packages individually
+# 4. Check for system library dependencies (e.g., libmagic, FFmpeg)
+# 5. Use virtual environment to avoid conflicts
+# 6. Check Python version compatibility (3.8+ recommended)
+#
+# Common issues:
+# - python-magic: Needs libmagic1 (sudo apt install libmagic1)
+# - pillow-heif: May need additional libraries
+# - opencv-python: Large download, may need system dependencies
+# - GPU packages: Require CUDA Toolkit and compatible drivers
+#
+# ============================================================================

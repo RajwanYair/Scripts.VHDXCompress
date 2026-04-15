@@ -1,0 +1,66 @@
+2025-10-20 12:20:59 - vhdx_compress - \033[32mINFO\033[0m - Running CLI interface
+2025-10-20 12:21:00 - vhdx_compress - \033[32mINFO\033[0m - Starting VHDX file discovery...
+2025-10-20 12:21:00 - vhdx_compress - \033[32mINFO\033[0m - Discovering VHDX files...
+2025-10-20 12:21:00 - vhdx_compress - \033[32mINFO\033[0m - Scanning C:\
+2025-10-20 12:22:06 - vhdx_compress - \033[32mINFO\033[0m - Scanning C:\Users\ryair\AppData\Local\Packages
+2025-10-20 12:22:07 - vhdx_compress - \033[32mINFO\033[0m - Discovered 2 VHDX files
+2025-10-20 12:22:07 - vhdx_compress - \033[32mINFO\033[0m - Discovery complete: 2 VHDX files found
+2025-10-20 12:22:37 - vhdx_compress - \033[32mINFO\033[0m - Running CLI interface
+2025-10-20 12:23:07 - vhdx_compress - \033[32mINFO\033[0m - Running CLI interface
+2025-10-20 12:23:07 - vhdx_compress - \033[32mINFO\033[0m - Starting VHDX file discovery...
+2025-10-20 12:23:07 - vhdx_compress - \033[32mINFO\033[0m - Discovering VHDX files...
+2025-10-20 12:23:07 - vhdx_compress - \033[32mINFO\033[0m - Scanning C:\
+2025-10-20 12:23:43 - vhdx_compress - \033[32mINFO\033[0m - Scanning C:\Users\ryair\AppData\Local\Packages
+2025-10-20 12:23:44 - vhdx_compress - \033[32mINFO\033[0m - Discovered 2 VHDX files
+2025-10-20 12:23:44 - vhdx_compress - \033[32mINFO\033[0m - Discovery complete: 2 VHDX files found
+2025-10-28 10:25:09 - vhdx_compress - \033[32mINFO\033[0m - Launching tkinter GUI interface
+2025-10-28 10:25:47 - vhdx_compress - \033[32mINFO\033[0m - Starting VHDX file discovery...
+2025-10-28 10:26:53 - vhdx_compress - \033[32mINFO\033[0m - Discovery complete: 2 VHDX files found
+2025-10-28 10:28:23 - vhdx_compress - \033[32mINFO\033[0m - Launching tkinter GUI interface
+2025-10-28 10:29:01 - vhdx_compress - \033[32mINFO\033[0m - Starting VHDX file discovery...
+2025-10-28 10:29:51 - vhdx_compress - \033[32mINFO\033[0m - Discovery complete: 2 VHDX files found
+2025-10-28 10:30:03 - vhdx_compress - \033[32mINFO\033[0m - Starting compression of 2 VHDX files
+2025-10-28 10:30:03 - vhdx_compress - \033[32mINFO\033[0m - Compressing C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx
+2025-10-28 10:30:03 - vhdx_compress - \033[32mINFO\033[0m - Compressing C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx
+2025-10-28 10:30:09 - vhdx_compress - \033[33mWARNING\033[0m - Hyper-V compression failed: Optimize-VHD : Failed to compact the virtual disk.
+The system failed to compact 
+'C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx'.
+Failed to compact the virtual disk.
+The system failed to compact 
+'C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx': The requested 
+resource is in use. (0x800700AA).
+At line:1 char:1
++ Optimize-VHD -Path 'C:\Users\ryair\AppData\Local\Packages\CanonicalGr ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceBusy: (:) [Optimize-VHD], VirtualizationException
+    + FullyQualifiedErrorId : ObjectInUse,Microsoft.Vhd.PowerShell.Cmdlets.OptimizeVhd
+ 
+
+2025-10-28 10:30:12 - vhdx_compress - \033[33mWARNING\033[0m - DiskPart compression failed: 
+Microsoft DiskPart version 10.0.26100.1150
+
+Copyright (C) Microsoft Corporation.
+On computer: SOC-5CG2070WFN
+
+DiskPart successfully selected the virtual disk file.
+
+DiskPart has encountered an error: The process cannot access the file because it is being used by another process.
+See the System Event Log for more information.
+
+2025-10-28 10:30:24 - vhdx_compress - \033[32mINFO\033[0m - Compressed using Hyper-V PowerShell
+2025-10-28 10:30:24 - vhdx_compress - \033[32mINFO\033[0m - Compression complete: 1 successful, 1 failed
+2025-10-28 10:30:24 - vhdx_compress - \033[32mINFO\033[0m - Total space saved: 133.00 MB
+2025-10-28 10:30:50 - vhdx_compress - \033[32mINFO\033[0m - Starting compression of 2 VHDX files
+2025-10-28 10:30:50 - vhdx_compress - \033[32mINFO\033[0m - Compressing C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx
+2025-10-28 10:31:05 - vhdx_compress - \033[32mINFO\033[0m - Compressed using Hyper-V PowerShell
+2025-10-28 10:31:05 - vhdx_compress - \033[32mINFO\033[0m - Compressing C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx
+2025-10-28 10:31:18 - vhdx_compress - \033[32mINFO\033[0m - Compressed using Hyper-V PowerShell
+2025-10-28 10:31:18 - vhdx_compress - \033[32mINFO\033[0m - Compression complete: 2 successful, 0 failed
+2025-10-28 10:31:18 - vhdx_compress - \033[32mINFO\033[0m - Total space saved: 266.00 MB
+2025-10-28 10:31:40 - vhdx_compress - \033[32mINFO\033[0m - Starting compression of 2 VHDX files
+2025-10-28 10:31:40 - vhdx_compress - \033[32mINFO\033[0m - Compressing C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx
+2025-10-28 10:31:55 - vhdx_compress - \033[32mINFO\033[0m - Compressed using Hyper-V PowerShell
+2025-10-28 10:31:55 - vhdx_compress - \033[32mINFO\033[0m - Compressing C:\Users\ryair\AppData\Local\Packages\CanonicalGroupLimited.UbuntuPreview_79rhkp1fndgsc\LocalState\ext4.vhdx
+2025-10-28 10:32:10 - vhdx_compress - \033[32mINFO\033[0m - Compressed using Hyper-V PowerShell
+2025-10-28 10:32:10 - vhdx_compress - \033[32mINFO\033[0m - Compression complete: 2 successful, 0 failed
+2025-10-28 10:32:10 - vhdx_compress - \033[32mINFO\033[0m - Total space saved: 266.00 MB
