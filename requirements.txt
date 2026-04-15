@@ -422,7 +422,7 @@ torchvision>=0.15.0
 Wand>=0.6.13
 
 # Translation services - INSTALLED SUCCESSFULLY
-googletrans==4.0.0rc1
+googletrans==4.0.2
 deep-translator>=1.11.4
 
 # Fast JPEG processing - INSTALLED SUCCESSFULLY (requires libturbojpeg library)
