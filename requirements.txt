@@ -237,7 +237,7 @@ idna>=2.0
 
 # Secure credential storage
 # APT ALTERNATIVE: python3-keyring (may be older)
-keyring>=24.0.0
+keyring>=25.7.0
 
 # JWT tokens for authentication
 python-jose[cryptography]>=3.3.0
