@@ -297,7 +297,7 @@ pandas>=2.1.0
 matplotlib>=3.8.0
 
 # Interactive charts and graphs
-plotly>=5.15.0
+plotly>=6.7.0
 
 # ============================================================================
 # LOGGING & MONITORING
